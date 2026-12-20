@@ -45,4 +45,7 @@ var customer_preference_resources: Array[String] = [
 	"res://customers/resources/strong_coffee.tres",
 	"res://customers/resources/super_chocolatey.tres",
 	"res://customers/resources/whipped_cream_topped.tres",
+	"res://customers/resources/performative.tres",
+	"res://customers/resources/sugar_rushy.tres",
+	"res://customers/resources/caramel_topped.tres"
 ]

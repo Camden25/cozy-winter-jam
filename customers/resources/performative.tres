@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CustomerPreference" format=3 uid="uid://csyr1fa0fmrxc"]
+
+[ext_resource type="Script" uid="uid://c3t6v6vunraks" path="res://items/scripts/drink_component.gd" id="1_nfk20"]
+[ext_resource type="Resource" uid="uid://bi7up221jmmr1" path="res://items/resources/whipped_cream.tres" id="2_mhhg6"]
+[ext_resource type="Resource" uid="uid://vp5dn24jb38f" path="res://items/resources/creamer.tres" id="3_cx16l"]
+[ext_resource type="Resource" uid="uid://cy4a8gbjfxknu" path="res://items/resources/coffee.tres" id="4_hqs8f"]
+[ext_resource type="Resource" uid="uid://d1v1joapwshcr" path="res://items/resources/peppermint_syrup.tres" id="5_7jlee"]
+[ext_resource type="Resource" uid="uid://q6sndhpd1q5k" path="res://items/resources/chocolate_syrup.tres" id="6_o7epy"]
+[ext_resource type="Resource" uid="uid://dtw285trrgvgy" path="res://items/resources/caramel.tres" id="7_upe22"]
+[ext_resource type="Script" uid="uid://41pgevohoftc" path="res://customers/scripts/customer_preference.gd" id="8_gf3v4"]
+
+[resource]
+script = ExtResource("8_gf3v4")
+name = "Performative"
+requirements = Array[ExtResource("1_nfk20")]([ExtResource("3_cx16l"), ExtResource("4_hqs8f"), ExtResource("5_7jlee"), ExtResource("6_o7epy"), ExtResource("7_upe22")])
+restrictions = Array[ExtResource("1_nfk20")]([ExtResource("2_mhhg6")])
+metadata/_custom_type_script = "uid://41pgevohoftc"

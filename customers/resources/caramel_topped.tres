@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CustomerPreference" format=3 uid="uid://shjlbbt62xoi"]
+
+[ext_resource type="Script" uid="uid://c3t6v6vunraks" path="res://items/scripts/drink_component.gd" id="1_fwpeq"]
+[ext_resource type="Script" uid="uid://41pgevohoftc" path="res://customers/scripts/customer_preference.gd" id="2_imcgr"]
+[ext_resource type="Resource" uid="uid://dtw285trrgvgy" path="res://items/resources/caramel.tres" id="2_k3mo7"]
+
+[resource]
+script = ExtResource("2_imcgr")
+name = "Caramel Topped"
+requirements = Array[ExtResource("1_fwpeq")]([ExtResource("2_k3mo7")])
+metadata/_custom_type_script = "uid://41pgevohoftc"

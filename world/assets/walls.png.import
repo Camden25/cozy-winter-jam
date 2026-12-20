@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d3evb5604w1m1"
-path="res://.godot/imported/walls.png-d6c542837f1d2f142f5347d689cf90ae.ctex"
+path="res://.godot/imported/Walls.png-376a6c341100e0bfa3e617fdd31462ad.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://world/assets/walls.png"
-dest_files=["res://.godot/imported/walls.png-d6c542837f1d2f142f5347d689cf90ae.ctex"]
+source_file="res://world/assets/Walls.png"
+dest_files=["res://.godot/imported/Walls.png-376a6c341100e0bfa3e617fdd31462ad.ctex"]
 
 [params]
 

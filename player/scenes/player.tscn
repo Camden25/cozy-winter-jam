@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://cv33jlb03wvc7" path="res://player/assets/elf.png" id="3_8h4do"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_apn28"]
+size = Vector2(20, 9)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_rqgmv"]
 radius = 30.0
@@ -14,6 +15,7 @@ collision_layer = 2
 script = ExtResource("1_apn28")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=408446135]
+position = Vector2(0, 11.5)
 shape = SubResource("RectangleShape2D_apn28")
 
 [node name="PickupArea" type="Area2D" parent="." unique_id=928237717]

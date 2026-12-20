@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cmr53bieuqa1q"]
+
+[ext_resource type="Script" uid="uid://yfowi2e04q6d" path="res://items/scripts/item_spawner.gd" id="1_qec0f"]
+[ext_resource type="PackedScene" uid="uid://bycg2vef3bvtd" path="res://items/scenes/item_pickup.tscn" id="2_vejxm"]
+
+[node name="ItemSpawner" type="Node2D" unique_id=904236287]
+script = ExtResource("1_qec0f")
+item_pickup_scene = ExtResource("2_vejxm")

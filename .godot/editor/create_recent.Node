@@ -1,2 +1,9 @@
 CollisionShape2D
+Machine
+Inventory
+Node2D
+Node
+Area2D
+Label
+Sprite2D
 CharacterBody2D

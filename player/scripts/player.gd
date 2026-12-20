@@ -1,3 +1,4 @@
+class_name Player
 extends CharacterBody2D
 
 var speed = 300
@@ -8,6 +9,10 @@ var stamina_usage = 25
 var stamina_regen = 20
 var slowed = false
 var slowed_multiplier = 0.7
+
+@onready var pickup_area: Area2D = $PickupArea
+@onready var interaction_area: Area2D = $InteractionArea
+@onready var inventory: Inventory = $Inventory
 
 func _physics_process(delta: float) -> void:
 	velocity.x = 0
@@ -33,13 +38,29 @@ func _physics_process(delta: float) -> void:
 	else:
 		if stamina < max_stamina:
 			stamina += stamina_regen * delta
-			
+	
 	if stamina == 0:
 		slowed = true
 	if stamina > 20:
 		slowed = false
-		
+	
 	if slowed == true:
 		velocity *= slowed_multiplier
 	
 	move_and_slide()
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("pickup"):
+		var valid_pickups = pickup_area.get_overlapping_areas()
+		if valid_pickups.size() > 0:
+			var pickup = valid_pickups[0]
+			if pickup is ItemPickup:
+				pickup.pick_up()
+				inventory.pickup_item(pickup.item)
+	
+	if event.is_action_pressed("interact"):
+		var valid_interactables = interaction_area.get_overlapping_areas()
+		if valid_interactables.size() > 0:
+			var interactable = valid_interactables[0]
+			if interactable is Interactable:
+				interactable.start_interaction(self)

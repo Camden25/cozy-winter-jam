@@ -1,2 +1,16 @@
 res://player/scenes/player.tscn
 res://player/scripts/player.gd
+res://items/scenes/item_pickup.tscn
+res://items/scripts/item.gd
+res://items/scripts/item_pickup.gd
+res://items/scripts/drink.gd
+res://items/scenes/item_spawner.tscn
+res://items/scripts/item_spawner.gd
+res://items/resources/coffee_grounds.tres
+res://world/scenes/world.tscn
+res://player/scripts/inventory.gd
+res://items/scripts/interactable.gd
+res://items/scripts/machine.gd
+res://items/resources/coffee.tres
+res://items/scripts/drink_component.gd
+res://items/scripts/drink_component_adder.gd

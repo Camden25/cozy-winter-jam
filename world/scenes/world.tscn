@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://d1h0y5mrpp2vi"]
+
+[ext_resource type="PackedScene" uid="uid://bhppymqcamojq" path="res://player/scenes/player.tscn" id="1_v1eft"]
+[ext_resource type="PackedScene" uid="uid://cmr53bieuqa1q" path="res://items/scenes/item_spawner.tscn" id="2_rf5xd"]
+[ext_resource type="Resource" uid="uid://k53otqnywlud" path="res://items/resources/coffee_grounds.tres" id="3_jvmqm"]
+[ext_resource type="Script" uid="uid://blaal7g1lsrcj" path="res://items/scripts/simple_machine.gd" id="4_jvmqm"]
+[ext_resource type="Resource" uid="uid://c2wiywx31owpv" path="res://items/resources/coffee.tres" id="5_65od5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_65od5"]
+
+[node name="World" type="Node2D" unique_id=683268415]
+
+[node name="Player" parent="." unique_id=120068648 instance=ExtResource("1_v1eft")]
+
+[node name="ItemSpawner" parent="." unique_id=904236287 instance=ExtResource("2_rf5xd")]
+position = Vector2(259, 113)
+item = ExtResource("3_jvmqm")
+
+[node name="ItemHolder" type="Node2D" parent="." unique_id=552948225 groups=["ItemHolder"]]
+
+[node name="Machine" type="Area2D" parent="." unique_id=1439798676]
+position = Vector2(125, 250)
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("4_jvmqm")
+input_item = ExtResource("3_jvmqm")
+output_item = ExtResource("5_65od5")
+duration = 1.0
+metadata/_custom_type_script = "uid://blaal7g1lsrcj"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Machine" unique_id=245415528]
+shape = SubResource("RectangleShape2D_65od5")

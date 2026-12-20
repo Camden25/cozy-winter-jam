@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c3t6v6vunraks" path="res://items/scripts/drink_component.gd" id="1_rxwk3"]
 [ext_resource type="Script" uid="uid://41pgevohoftc" path="res://customers/scripts/customer_preference.gd" id="2_e5ctg"]
-[ext_resource type="Resource" uid="uid://q6sndhpd1q5k" path="res://items/resources/chocolate.tres" id="2_lc437"]
+[ext_resource type="Resource" uid="uid://q6sndhpd1q5k" path="res://items/resources/chocolate_syrup.tres" id="2_lc437"]
 
 [resource]
 script = ExtResource("2_e5ctg")

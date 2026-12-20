@@ -1,10 +1,11 @@
-[gd_resource type="Resource" script_class="Item" format=3 uid="uid://dtw285trrgvgy"]
+[gd_resource type="Resource" script_class="DrinkComponent" format=3 uid="uid://dtw285trrgvgy"]
 
-[ext_resource type="Script" uid="uid://6eovmnpcpcx" path="res://items/scripts/item.gd" id="1_h0fuo"]
+[ext_resource type="Script" uid="uid://c3t6v6vunraks" path="res://items/scripts/drink_component.gd" id="1_h0fuo"]
 [ext_resource type="Texture2D" uid="uid://c1r4ird5vytl3" path="res://items/assets/Caramel.png" id="2_lkijf"]
 
 [resource]
 script = ExtResource("1_h0fuo")
+color = Color(0.8745098, 0.44313726, 0.14901961, 1)
 item_name = "Caramel"
 texture = ExtResource("2_lkijf")
-metadata/_custom_type_script = "uid://6eovmnpcpcx"
+metadata/_custom_type_script = "uid://c3t6v6vunraks"

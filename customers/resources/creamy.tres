@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CustomerPreference" format=3 uid="uid://davva4xcmjxjy"]
+
+[ext_resource type="Script" uid="uid://c3t6v6vunraks" path="res://items/scripts/drink_component.gd" id="1_mkl81"]
+[ext_resource type="Resource" uid="uid://vp5dn24jb38f" path="res://items/resources/creamer.tres" id="2_0wbc5"]
+[ext_resource type="Script" uid="uid://41pgevohoftc" path="res://customers/scripts/customer_preference.gd" id="2_wxn16"]
+
+[resource]
+script = ExtResource("2_wxn16")
+name = "Creamy"
+requirements = Array[ExtResource("1_mkl81")]([ExtResource("2_0wbc5")])
+metadata/_custom_type_script = "uid://41pgevohoftc"

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CustomerPreference" format=3 uid="uid://bbmcu6yyj7c7g"]
+
+[ext_resource type="Script" uid="uid://c3t6v6vunraks" path="res://items/scripts/drink_component.gd" id="1_ptsxb"]
+[ext_resource type="Resource" uid="uid://bi7up221jmmr1" path="res://items/resources/whipped_cream.tres" id="2_vd5cr"]
+[ext_resource type="Script" uid="uid://41pgevohoftc" path="res://customers/scripts/customer_preference.gd" id="2_vvj0a"]
+
+[resource]
+script = ExtResource("2_vvj0a")
+name = "Whipped Cream Topped"
+requirements = Array[ExtResource("1_ptsxb")]([ExtResource("2_vd5cr")])
+metadata/_custom_type_script = "uid://41pgevohoftc"

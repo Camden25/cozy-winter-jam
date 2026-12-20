@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DrinkComponent" format=3 uid="uid://q6sndhpd1q5k"]
+
+[ext_resource type="Script" uid="uid://c3t6v6vunraks" path="res://items/scripts/drink_component.gd" id="1_rugyg"]
+[ext_resource type="Texture2D" uid="uid://bwx7betuas8ex" path="res://items/assets/chocolate_syrup.png" id="2_i1fh0"]
+
+[resource]
+script = ExtResource("1_rugyg")
+color = Color(0.24705882, 0.09411765, 0.011764706, 1)
+item_name = "Chocolate Syrup"
+texture = ExtResource("2_i1fh0")
+metadata/_custom_type_script = "uid://c3t6v6vunraks"

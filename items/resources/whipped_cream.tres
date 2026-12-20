@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DrinkComponent" format=3 uid="uid://bi7up221jmmr1"]
+
+[ext_resource type="Script" uid="uid://c3t6v6vunraks" path="res://items/scripts/drink_component.gd" id="1_ojrkr"]
+[ext_resource type="Texture2D" uid="uid://d020q6xjfuwyw" path="res://items/assets/WhippedCream.png" id="2_fx8ug"]
+
+[resource]
+script = ExtResource("1_ojrkr")
+color = Color(0.9137255, 0.91764706, 0.8901961, 1)
+item_name = "Whipped Cream"
+texture = ExtResource("2_fx8ug")
+metadata/_custom_type_script = "uid://c3t6v6vunraks"

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DrinkComponent" format=3 uid="uid://vp5dn24jb38f"]
+
+[ext_resource type="Script" uid="uid://c3t6v6vunraks" path="res://items/scripts/drink_component.gd" id="1_xfejs"]
+[ext_resource type="Texture2D" uid="uid://c6k5xiadfgw2b" path="res://items/assets/Creamer.png" id="2_mt5g3"]
+
+[resource]
+script = ExtResource("1_xfejs")
+color = Color(0.26666668, 0.8156863, 0.7411765, 1)
+item_name = "Creamer"
+texture = ExtResource("2_mt5g3")
+metadata/_custom_type_script = "uid://c3t6v6vunraks"

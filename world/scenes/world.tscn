@@ -4,7 +4,6 @@
 [ext_resource type="PackedScene" uid="uid://cmr53bieuqa1q" path="res://items/scenes/item_spawner.tscn" id="2_rf5xd"]
 [ext_resource type="Script" uid="uid://c5d4vaqpp3qls" path="res://items/scripts/drink.gd" id="3_1qa1k"]
 [ext_resource type="Resource" uid="uid://k53otqnywlud" path="res://items/resources/coffee_grounds.tres" id="3_jvmqm"]
-[ext_resource type="Script" uid="uid://c3t6v6vunraks" path="res://items/scripts/drink_component.gd" id="3_kl01c"]
 [ext_resource type="Texture2D" uid="uid://f8t00vmy1igr" path="res://items/assets/cup-Sheet.png" id="4_576h8"]
 [ext_resource type="Script" uid="uid://blaal7g1lsrcj" path="res://items/scripts/simple_machine.gd" id="4_jvmqm"]
 [ext_resource type="Resource" uid="uid://cy4a8gbjfxknu" path="res://items/resources/coffee.tres" id="5_65od5"]
@@ -12,16 +11,25 @@
 [ext_resource type="Script" uid="uid://c2mvp6npkyjo3" path="res://items/scripts/trash_can.gd" id="6_1qa1k"]
 [ext_resource type="Texture2D" uid="uid://yl7atpda6ok4" path="res://items/assets/trash_can.png" id="7_576h8"]
 [ext_resource type="Resource" uid="uid://btp2lo2jxfuqk" path="res://items/resources/coffee_beans.tres" id="9_fhsbw"]
+[ext_resource type="Resource" uid="uid://dtw285trrgvgy" path="res://items/resources/caramel.tres" id="12_3f3uf"]
 [ext_resource type="Script" uid="uid://dphdnhhjlg4d7" path="res://items/scripts/drink_mixer.gd" id="12_wqfff"]
 [ext_resource type="Resource" uid="uid://po4uyel1qc3b" path="res://items/resources/peppermint.tres" id="13_6nv2u"]
 [ext_resource type="Resource" uid="uid://d1v1joapwshcr" path="res://items/resources/peppermint_syrup.tres" id="14_kl01c"]
-[ext_resource type="Texture2D" uid="uid://dxoa66m8sg0x8" path="res://world/assets/Floor.png" id="16_nc1lp"]
+[ext_resource type="Texture2D" uid="uid://dxoa66m8sg0x8" path="res://world/assets/floor.png" id="16_nc1lp"]
 [ext_resource type="Texture2D" uid="uid://bm5tfr7xk64mb" path="res://items/assets/CoffeeGrinder.png" id="16_uo21g"]
-[ext_resource type="Texture2D" uid="uid://d3evb5604w1m1" path="res://world/assets/Walls.png" id="17_6ywc2"]
+[ext_resource type="Texture2D" uid="uid://d3evb5604w1m1" path="res://world/assets/walls.png" id="17_6ywc2"]
 [ext_resource type="Texture2D" uid="uid://d2c1lmtxx6ejd" path="res://items/assets/coffeePot.png" id="18_5htui"]
-[ext_resource type="Texture2D" uid="uid://6sqn3dbvxaw8" path="res://world/assets/Table.png" id="18_6ywc2"]
+[ext_resource type="Texture2D" uid="uid://6sqn3dbvxaw8" path="res://world/assets/table.png" id="18_6ywc2"]
 [ext_resource type="Texture2D" uid="uid://dm7ngapdahjq3" path="res://items/assets/DrinkMixer.png" id="20_1f4a0"]
 [ext_resource type="Texture2D" uid="uid://cbs1ki48pom81" path="res://items/assets/PeppermintExtractor.png" id="22_pr880"]
+[ext_resource type="Resource" uid="uid://ds0tp7lw6qlmg" path="res://items/resources/chocolate.tres" id="23_1f4a0"]
+[ext_resource type="Resource" uid="uid://q6sndhpd1q5k" path="res://items/resources/chocolate_syrup.tres" id="24_pr880"]
+[ext_resource type="Texture2D" uid="uid://bqghijqw50wpt" path="res://items/assets/chocolate_extractor.png" id="25_pr880"]
+[ext_resource type="Script" uid="uid://bdc8qakcc6xe7" path="res://customers/scripts/customer_controller.gd" id="26_3f3uf"]
+[ext_resource type="Script" uid="uid://dgghn383biqcj" path="res://items/scripts/drink_component_adder.gd" id="26_7dw75"]
+[ext_resource type="Texture2D" uid="uid://c6k5xiadfgw2b" path="res://items/assets/Creamer.png" id="27_1n0og"]
+[ext_resource type="Resource" uid="uid://vp5dn24jb38f" path="res://items/resources/creamer.tres" id="27_ubl6u"]
+[ext_resource type="Texture2D" uid="uid://d020q6xjfuwyw" path="res://items/assets/WhippedCream.png" id="29_t42af"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ccdw7"]
 size = Vector2(575, 220)
@@ -54,7 +62,7 @@ texture = ExtResource("16_nc1lp")
 [node name="Walls" type="Sprite2D" parent="." unique_id=365347053]
 show_behind_parent = true
 texture_filter = 1
-position = Vector2(288, 50)
+position = Vector2(288, 7)
 texture = ExtResource("17_6ywc2")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="Walls" unique_id=2063288963]
@@ -66,7 +74,7 @@ shape = SubResource("RectangleShape2D_ccdw7")
 
 [node name="Table" type="Sprite2D" parent="." unique_id=2126249763]
 texture_filter = 1
-position = Vector2(355, 95)
+position = Vector2(452.2816, 79.281586)
 scale = Vector2(0.2, 0.2)
 skew = -0.08552122
 texture = ExtResource("18_6ywc2")
@@ -80,21 +88,95 @@ skew = 0.085210085
 position = Vector2(-2, 11)
 shape = SubResource("RectangleShape2D_6ywc2")
 
+[node name="Table2" type="Sprite2D" parent="." unique_id=1263135146]
+texture_filter = 1
+position = Vector2(315.64908, 79.281586)
+scale = Vector2(0.2, 0.2)
+skew = -0.08552122
+texture = ExtResource("18_6ywc2")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Table2" unique_id=586085180]
+position = Vector2(3.8579102, -45.16507)
+scale = Vector2(5, 5.0366144)
+skew = 0.085210085
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Table2/StaticBody2D" unique_id=388854919]
+position = Vector2(-2, 11)
+shape = SubResource("RectangleShape2D_6ywc2")
+
+[node name="Table3" type="Sprite2D" parent="." unique_id=517420582]
+texture_filter = 1
+position = Vector2(180.00002, 79)
+scale = Vector2(0.2, 0.2)
+skew = -0.08552122
+texture = ExtResource("18_6ywc2")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Table3" unique_id=1349790188]
+position = Vector2(3.8579102, -45.16507)
+scale = Vector2(5, 5.0366144)
+skew = 0.085210085
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Table3/StaticBody2D" unique_id=434609626]
+position = Vector2(-2, 11)
+shape = SubResource("RectangleShape2D_6ywc2")
+
+[node name="Table4" type="Sprite2D" parent="." unique_id=27239337]
+texture_filter = 1
+position = Vector2(72.281586, 136.28159)
+rotation = -1.5707964
+scale = Vector2(0.2, 0.2)
+skew = 0.08726646
+texture = ExtResource("18_6ywc2")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Table4" unique_id=494685489]
+position = Vector2(3.8579102, -45.16507)
+scale = Vector2(5, 5.0366144)
+skew = 0.085210085
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Table4/StaticBody2D" unique_id=325977383]
+position = Vector2(-1.9999999, 10.000004)
+shape = SubResource("RectangleShape2D_6ywc2")
+
+[node name="Table5" type="Sprite2D" parent="." unique_id=2146562261]
+texture_filter = 1
+position = Vector2(70.281586, 254.28159)
+rotation = -1.5707964
+scale = Vector2(0.2, 0.2)
+skew = 0.10471976
+texture = ExtResource("18_6ywc2")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Table5" unique_id=593846458]
+position = Vector2(3.8579102, -45.16507)
+scale = Vector2(5, 5.0366144)
+skew = 0.085210085
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Table5/StaticBody2D" unique_id=1792066068]
+position = Vector2(-2, 11)
+shape = SubResource("RectangleShape2D_6ywc2")
+
 [node name="Player" parent="." unique_id=120068648 instance=ExtResource("1_v1eft")]
-position = Vector2(73, 152)
+position = Vector2(177, 181)
 
 [node name="DrinkSpawner" parent="." unique_id=904236287 instance=ExtResource("2_rf5xd")]
-position = Vector2(223, 280)
+position = Vector2(64, 159)
 item = SubResource("Resource_jvmqm")
 item_pickup_scene = ExtResource("5_576h8")
 
 [node name="CoffeeBeanSpawner" parent="." unique_id=1286354236 instance=ExtResource("2_rf5xd")]
-position = Vector2(315, 248)
+position = Vector2(66, 104)
 item = ExtResource("9_fhsbw")
 
 [node name="PeppermintSpawner" parent="." unique_id=1979901207 instance=ExtResource("2_rf5xd")]
-position = Vector2(398, 255)
+position = Vector2(64, 220)
 item = ExtResource("13_6nv2u")
+
+[node name="ChocolateSpawner" parent="." unique_id=958715703 instance=ExtResource("2_rf5xd")]
+position = Vector2(65, 257)
+item = ExtResource("23_1f4a0")
+
+[node name="CaramelSpawner" parent="." unique_id=809143967 instance=ExtResource("2_rf5xd")]
+position = Vector2(64, 290)
+item = ExtResource("12_3f3uf")
 
 [node name="ItemHolder" type="Node2D" parent="." unique_id=552948225 groups=["ItemHolder"]]
 
@@ -102,7 +184,7 @@ item = ExtResource("13_6nv2u")
 position = Vector2(288, 162)
 
 [node name="TrashCan" type="Area2D" parent="." unique_id=10141249]
-position = Vector2(83, 208)
+position = Vector2(186, 285)
 collision_layer = 8
 collision_mask = 0
 script = ExtResource("6_1qa1k")
@@ -117,7 +199,7 @@ texture_filter = 1
 texture = ExtResource("7_576h8")
 
 [node name="CoffeeGrinder" type="Area2D" parent="." unique_id=1179886791]
-position = Vector2(133, 275)
+position = Vector2(142, 76)
 collision_layer = 8
 collision_mask = 0
 script = ExtResource("4_jvmqm")
@@ -135,7 +217,7 @@ texture_filter = 1
 texture = ExtResource("16_uo21g")
 
 [node name="CoffeePot" type="Area2D" parent="." unique_id=879203601]
-position = Vector2(195, 140)
+position = Vector2(179, 77)
 collision_layer = 8
 collision_mask = 0
 script = ExtResource("4_jvmqm")
@@ -153,11 +235,12 @@ texture_filter = 1
 texture = ExtResource("18_5htui")
 
 [node name="DrinkMixer" type="Area2D" parent="." unique_id=36947477]
-position = Vector2(396, 83)
+position = Vector2(476, 75)
 collision_layer = 8
 collision_mask = 0
 script = ExtResource("12_wqfff")
-duration = 3.0
+duration = 4.0
+interactable_name = "Drink Mixer"
 metadata/_custom_type_script = "uid://dphdnhhjlg4d7"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DrinkMixer" unique_id=1056301859]
@@ -168,7 +251,7 @@ texture_filter = 1
 texture = ExtResource("20_1f4a0")
 
 [node name="PeppermintExtractor" type="Area2D" parent="." unique_id=1988577400]
-position = Vector2(315, 83)
+position = Vector2(277, 75)
 collision_layer = 8
 collision_mask = 0
 script = ExtResource("4_jvmqm")
@@ -184,3 +267,55 @@ shape = SubResource("RectangleShape2D_wqfff")
 [node name="Sprite2D" type="Sprite2D" parent="PeppermintExtractor" unique_id=1736076100]
 texture_filter = 1
 texture = ExtResource("22_pr880")
+
+[node name="ChocolateExtractor" type="Area2D" parent="." unique_id=168767338]
+position = Vector2(316, 75)
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("4_jvmqm")
+input_item = ExtResource("23_1f4a0")
+output_item = ExtResource("24_pr880")
+duration = 7.0
+interactable_name = "Chocolate Extractor"
+metadata/_custom_type_script = "uid://blaal7g1lsrcj"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ChocolateExtractor" unique_id=1957825255]
+shape = SubResource("RectangleShape2D_wqfff")
+
+[node name="Sprite2D" type="Sprite2D" parent="ChocolateExtractor" unique_id=1845323059]
+texture_filter = 1
+texture = ExtResource("25_pr880")
+
+[node name="CreamerAdder" type="Area2D" parent="." unique_id=939951966]
+position = Vector2(215, 77)
+script = ExtResource("26_7dw75")
+drink_component = ExtResource("27_ubl6u")
+duration = 3.0
+interactable_name = "Creamer Adder"
+metadata/_custom_type_script = "uid://dgghn383biqcj"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CreamerAdder" unique_id=2119833934]
+shape = SubResource("RectangleShape2D_wqfff")
+
+[node name="Sprite2D" type="Sprite2D" parent="CreamerAdder" unique_id=392511144]
+texture_filter = 1
+texture = ExtResource("27_1n0og")
+
+[node name="WhippedCreamAdder" type="Area2D" parent="." unique_id=469553357]
+position = Vector2(353, 76)
+script = ExtResource("26_7dw75")
+duration = 2.0
+interactable_name = "Whipped Cream Adder"
+metadata/_custom_type_script = "uid://dgghn383biqcj"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WhippedCreamAdder" unique_id=860414966]
+shape = SubResource("RectangleShape2D_wqfff")
+
+[node name="Sprite2D" type="Sprite2D" parent="WhippedCreamAdder" unique_id=796391472]
+texture_filter = 1
+texture = ExtResource("29_t42af")
+
+[node name="CustomerController" type="Node2D" parent="." unique_id=748875237]
+position = Vector2(458, 240)
+script = ExtResource("26_3f3uf")
+metadata/_custom_type_script = "uid://bdc8qakcc6xe7"

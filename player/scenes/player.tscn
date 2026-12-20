@@ -8,7 +8,7 @@
 size = Vector2(20, 9)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_rqgmv"]
-radius = 30.0
+radius = 35.0
 
 [node name="Player" type="CharacterBody2D" unique_id=120068648]
 collision_layer = 2

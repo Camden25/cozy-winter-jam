@@ -1,11 +1,10 @@
-[gd_resource type="Resource" script_class="DrinkComponent" format=3 uid="uid://q6sndhpd1q5k"]
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://ds0tp7lw6qlmg"]
 
-[ext_resource type="Script" uid="uid://c3t6v6vunraks" path="res://items/scripts/drink_component.gd" id="1_8acvm"]
+[ext_resource type="Script" uid="uid://6eovmnpcpcx" path="res://items/scripts/item.gd" id="1_sg7jv"]
 [ext_resource type="Texture2D" uid="uid://bfin1qjgjmx27" path="res://items/assets/chocolate.png" id="2_0fuyy"]
 
 [resource]
-script = ExtResource("1_8acvm")
-color = Color(0.29296875, 0.21028519, 0.1373291, 1)
+script = ExtResource("1_sg7jv")
 item_name = "Chocolate"
 texture = ExtResource("2_0fuyy")
-metadata/_custom_type_script = "uid://c3t6v6vunraks"
+metadata/_custom_type_script = "uid://6eovmnpcpcx"

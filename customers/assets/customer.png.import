@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dl7whtv0f2gpf"
-path="res://.godot/imported/DrinkMixer.png-b7e427d35b0870a1dbb16ac0ceca7047.ctex"
+uid="uid://dtqabqrvb5lpx"
+path="res://.godot/imported/customer.png-00f571717d3c0aa3269829673a41e66d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://items/DrinkMixer.png"
-dest_files=["res://.godot/imported/DrinkMixer.png-b7e427d35b0870a1dbb16ac0ceca7047.ctex"]
+source_file="res://customers/assets/customer.png"
+dest_files=["res://.godot/imported/customer.png-00f571717d3c0aa3269829673a41e66d.ctex"]
 
 [params]
 

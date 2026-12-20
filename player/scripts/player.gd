@@ -79,6 +79,10 @@ func _unhandled_input(event: InputEvent) -> void:
 			if pickup is ItemPickup:
 				pickup.pick_up()
 				inventory.pickup_item(pickup.item)
+		else:
+			if inventory.held_item != null:
+				inventory.spawn_item(inventory.held_item)
+				inventory.held_item = null
 	
 	if event.is_action_pressed("interact"):
 		var valid_interactables = interaction_area.get_overlapping_areas()

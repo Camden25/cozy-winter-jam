@@ -1,5 +1,8 @@
 6d3b77f294a95ad2bb592a87da89201d
-::res://::1797751320
-icon.svg::CompressedTexture2D::2974212257637594241::1797748885::1797748946::1::::<><><>0<>0<>4afb38fa93aa8bc1535f4245aab42aab<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
-::res://player/::1797751337
-::res://player/scene/::1797751337
+::res://::1797753314
+icon.svg::CompressedTexture2D::2974212257637594241::1797753085::1797753315::1::::<><><>0<>0<>4afb38fa93aa8bc1535f4245aab42aab<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://player/::1797753161
+::res://player/scenes/::1797753161
+player.tscn::PackedScene::2909662524503870234::1797753085::0::1::::<><><>0<>0<><>::uid://87fchxkdhlde::::res://player/scripts/player.gd
+::res://player/scripts/::1797753161
+player.gd::GDScript::2382599488389227390::1797753085::0::1::::<>CharacterBody2D<><>0<>0<><>::

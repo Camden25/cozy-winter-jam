@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://po4uyel1qc3b"]
+
+[ext_resource type="Script" uid="uid://6eovmnpcpcx" path="res://items/scripts/item.gd" id="1_0xe7l"]
+[ext_resource type="Texture2D" uid="uid://btuvrg2fo1752" path="res://items/assets/Peppermint.png" id="2_y2lml"]
+
+[resource]
+script = ExtResource("1_0xe7l")
+item_name = "Peppermint"
+texture = ExtResource("2_y2lml")
+metadata/_custom_type_script = "uid://6eovmnpcpcx"

@@ -1,9 +1,9 @@
+Camera2D
+Sprite2D
 CollisionShape2D
-Machine
 Inventory
 Node2D
 Node
 Area2D
 Label
-Sprite2D
 CharacterBody2D

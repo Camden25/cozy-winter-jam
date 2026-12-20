@@ -1,7 +1,7 @@
 class_name Player
 extends CharacterBody2D
 
-var speed = 300
+var speed = 100
 var sprint_multiplier = 2
 var max_stamina = 100
 var stamina = 100
@@ -13,6 +13,8 @@ var slowed_multiplier = 0.7
 @onready var pickup_area: Area2D = $PickupArea
 @onready var interaction_area: Area2D = $InteractionArea
 @onready var inventory: Inventory = $Inventory
+@onready var sprite: Sprite2D = $Sprite2D
+@onready var held_item_sprite: Sprite2D = $HeldItemSprite
 
 func _physics_process(delta: float) -> void:
 	velocity.x = 0
@@ -20,12 +22,20 @@ func _physics_process(delta: float) -> void:
 	
 	if Input.is_action_pressed("right"):
 		velocity.x += 1
+		sprite.frame = 0
+		held_item_sprite.visible = true
 	if Input.is_action_pressed("left"):
 		velocity.x += -1
+		sprite.frame = 0
+		held_item_sprite.visible = true
 	if Input.is_action_pressed("down"):
 		velocity.y += 1
+		sprite.frame = 0
+		held_item_sprite.visible = true
 	if Input.is_action_pressed("up"):
 		velocity.y += -1
+		sprite.frame = 1
+		held_item_sprite.visible = false
 	
 	velocity.normalized()
 	
@@ -48,6 +58,18 @@ func _physics_process(delta: float) -> void:
 		velocity *= slowed_multiplier
 	
 	move_and_slide()
+
+func _process(_delta: float) -> void:
+	set_held_item_texture()
+
+func set_held_item_texture() -> void:
+	if inventory.held_item == null:
+		held_item_sprite.texture = null
+		return
+	if inventory.held_item.texture == null:
+		held_item_sprite.texture = null
+		return
+	held_item_sprite.texture = inventory.held_item.texture
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("pickup"):

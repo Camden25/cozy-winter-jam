@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CustomerPreference" format=3 uid="uid://dbxh8qgfd6oao"]
+
+[ext_resource type="Script" uid="uid://c3t6v6vunraks" path="res://items/scripts/drink_component.gd" id="1_vlfen"]
+[ext_resource type="Script" uid="uid://41pgevohoftc" path="res://customers/scripts/customer_preference.gd" id="2_ixekt"]
+[ext_resource type="Resource" uid="uid://cy4a8gbjfxknu" path="res://items/resources/coffee.tres" id="2_p6t1k"]
+
+[resource]
+script = ExtResource("2_ixekt")
+name = "Coffee"
+requirements = Array[ExtResource("1_vlfen")]([ExtResource("2_p6t1k")])
+metadata/_custom_type_script = "uid://41pgevohoftc"

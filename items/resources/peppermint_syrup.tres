@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DrinkComponent" format=3 uid="uid://d1v1joapwshcr"]
+
+[ext_resource type="Script" uid="uid://c3t6v6vunraks" path="res://items/scripts/drink_component.gd" id="1_6570w"]
+[ext_resource type="Texture2D" uid="uid://b3j3pw12x60i4" path="res://items/assets/peppermint_syrup.png" id="2_tcx2f"]
+
+[resource]
+script = ExtResource("1_6570w")
+color = Color(0.96862745, 0.14509805, 0.14509805, 1)
+item_name = "Peppermint Syrup"
+texture = ExtResource("2_tcx2f")
+metadata/_custom_type_script = "uid://c3t6v6vunraks"

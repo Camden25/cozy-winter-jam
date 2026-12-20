@@ -9,7 +9,7 @@ extends Interactable
 @onready var item_pickup_scene:  PackedScene = preload("res://items/scenes/item_pickup.tscn")
 
 func _ready() -> void:
-	timer.wait_time = duration
+	timer.wait_time = max(duration, 0.001)
 	timer.autostart = false
 	timer.one_shot = true
 	timer.connect("timeout", _timer_timeout)
@@ -32,4 +32,5 @@ func spawn_item(item: Item) -> void:
 	get_tree().get_first_node_in_group("ItemHolder").add_child(item_pickup)
 
 func _timer_timeout():
-	spawn_item(output_item)
+	if output_item != null:
+		spawn_item(output_item)

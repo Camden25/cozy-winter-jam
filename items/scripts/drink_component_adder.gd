@@ -7,7 +7,7 @@ extends Interactable
 var input_drink: Drink
 
 @onready var timer: Timer = Timer.new()
-@onready var item_pickup_scene:  PackedScene = preload("res://items/scenes/item_pickup.tscn")
+@onready var item_pickup_scene:  PackedScene = preload("res://items/scenes/drink_pickup.tscn")
 
 func _ready() -> void:
 	timer.wait_time = duration
@@ -34,7 +34,7 @@ func spawn_item(item: Item) -> void:
 	get_tree().get_first_node_in_group("ItemHolder").add_child(item_pickup)
 
 func _timer_timeout():
-	var output_drink: Drink = Drink.new()
-	output_drink.components = input_drink.components
+	var output_drink: Drink = input_drink.duplicate()
 	output_drink.components.append(drink_component)
+	input_drink = null
 	spawn_item(output_drink)

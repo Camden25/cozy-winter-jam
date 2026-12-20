@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CustomerPreference" format=3 uid="uid://kn72uvn4v54q"]
+
+[ext_resource type="Script" uid="uid://c3t6v6vunraks" path="res://items/scripts/drink_component.gd" id="1_xp5up"]
+[ext_resource type="Script" uid="uid://41pgevohoftc" path="res://customers/scripts/customer_preference.gd" id="2_cbnmu"]
+[ext_resource type="Resource" uid="uid://d1v1joapwshcr" path="res://items/resources/peppermint_syrup.tres" id="2_u6f0p"]
+
+[resource]
+script = ExtResource("2_cbnmu")
+name = "Festive"
+requirements = Array[ExtResource("1_xp5up")]([ExtResource("2_u6f0p")])
+metadata/_custom_type_script = "uid://41pgevohoftc"

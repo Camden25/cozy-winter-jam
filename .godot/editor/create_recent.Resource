@@ -1,1 +1,3 @@
+CustomerPreference
+DrinkComponent
 Item

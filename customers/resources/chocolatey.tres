@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CustomerPreference" format=3 uid="uid://di1feurb65vin"]
+
+[ext_resource type="Script" uid="uid://c3t6v6vunraks" path="res://items/scripts/drink_component.gd" id="1_nrttd"]
+[ext_resource type="Script" uid="uid://41pgevohoftc" path="res://customers/scripts/customer_preference.gd" id="2_14qhv"]
+[ext_resource type="Resource" uid="uid://q6sndhpd1q5k" path="res://items/resources/chocolate.tres" id="2_pdlmv"]
+
+[resource]
+script = ExtResource("2_14qhv")
+name = "Chocolatey"
+requirements = Array[ExtResource("1_nrttd")]([ExtResource("2_pdlmv")])
+metadata/_custom_type_script = "uid://41pgevohoftc"

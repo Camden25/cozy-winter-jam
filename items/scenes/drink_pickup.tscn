@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://qerhgqbsmsgb"]
+
+[ext_resource type="Script" uid="uid://bw56lkbe17ybi" path="res://items/scripts/drink_pickup.gd" id="1_m48be"]
+[ext_resource type="Texture2D" uid="uid://f8t00vmy1igr" path="res://items/assets/cup-Sheet.png" id="2_d3ot5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_arksj"]
+
+[node name="DrinkPickup" type="Area2D" unique_id=1610219602]
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_m48be")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1822230074]
+shape = SubResource("RectangleShape2D_arksj")
+
+[node name="Label" type="Label" parent="." unique_id=874482310]
+offset_left = -51.0
+offset_top = -33.0
+offset_right = 51.0
+offset_bottom = -10.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DrinkLayers" type="Node2D" parent="." unique_id=231810561]
+
+[node name="0" type="ColorRect" parent="DrinkLayers" unique_id=767990208]
+offset_left = -3.0
+offset_top = 3.0
+offset_right = 3.0
+offset_bottom = 4.0
+color = Color(0.4, 0.21333335, 0, 0)
+
+[node name="1" type="ColorRect" parent="DrinkLayers" unique_id=951635235]
+offset_left = -3.0
+offset_top = 2.0
+offset_right = 3.0
+offset_bottom = 3.0
+color = Color(0.4, 0.21333335, 0, 0)
+
+[node name="2" type="ColorRect" parent="DrinkLayers" unique_id=48092551]
+offset_left = -3.0
+offset_top = 1.0
+offset_right = 3.0
+offset_bottom = 2.0
+color = Color(0.4, 0.21333335, 0, 0)
+
+[node name="3" type="ColorRect" parent="DrinkLayers" unique_id=851579126]
+offset_left = -3.0
+offset_right = 3.0
+offset_bottom = 1.0
+color = Color(0.4, 0.21333335, 0, 0)
+
+[node name="4" type="ColorRect" parent="DrinkLayers" unique_id=1421958296]
+offset_left = -3.0
+offset_top = -1.0
+offset_right = 3.0
+color = Color(0.4, 0.21333335, 0, 0)
+
+[node name="Top" type="ColorRect" parent="." unique_id=889290160]
+offset_left = -3.0
+offset_top = -3.0
+offset_right = 3.0
+offset_bottom = -1.0
+color = Color(0, 0, 0, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=147102353]
+texture_filter = 1
+texture = ExtResource("2_d3ot5")

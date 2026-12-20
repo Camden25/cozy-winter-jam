@@ -1,6 +1,6 @@
 class_name Drink
 extends Item
 
-@export var size: int = 5
+@export var max_size: int = 5
 
-var components: Array[DrinkComponent] = []
+@export var components: Array[DrinkComponent] = []

@@ -39,5 +39,6 @@ texture_filter = 1
 texture = ExtResource("3_8h4do")
 hframes = 2
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1653882202]
-zoom = Vector2(2, 2)
+[node name="HeldItemSprite" type="Sprite2D" parent="." unique_id=1876028883]
+texture_filter = 1
+position = Vector2(0, 10)

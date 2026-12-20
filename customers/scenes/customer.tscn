@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dfg0lj3wkiqrd"]
+
+[ext_resource type="Script" uid="uid://bqg1po4vxvlfo" path="res://customers/scripts/customer.gd" id="1_7ey2t"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7ey2t"]
+
+[node name="Customer" type="Area2D" unique_id=1484293723]
+script = ExtResource("1_7ey2t")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=367983227]
+shape = SubResource("RectangleShape2D_7ey2t")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=384511960]

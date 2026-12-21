@@ -15,11 +15,11 @@
 [ext_resource type="Script" uid="uid://dphdnhhjlg4d7" path="res://items/scripts/drink_mixer.gd" id="12_wqfff"]
 [ext_resource type="Resource" uid="uid://po4uyel1qc3b" path="res://items/resources/peppermint.tres" id="13_6nv2u"]
 [ext_resource type="Resource" uid="uid://d1v1joapwshcr" path="res://items/resources/peppermint_syrup.tres" id="14_kl01c"]
-[ext_resource type="Texture2D" uid="uid://dxoa66m8sg0x8" path="res://world/assets/Floor.png" id="16_nc1lp"]
+[ext_resource type="Texture2D" uid="uid://dxoa66m8sg0x8" path="res://world/assets/floor.png" id="16_nc1lp"]
 [ext_resource type="Texture2D" uid="uid://bm5tfr7xk64mb" path="res://items/assets/CoffeeGrinder.png" id="16_uo21g"]
-[ext_resource type="Texture2D" uid="uid://d3evb5604w1m1" path="res://world/assets/Walls.png" id="17_6ywc2"]
+[ext_resource type="Texture2D" uid="uid://d3evb5604w1m1" path="res://world/assets/walls.png" id="17_6ywc2"]
 [ext_resource type="Texture2D" uid="uid://d2c1lmtxx6ejd" path="res://items/assets/coffeePot.png" id="18_5htui"]
-[ext_resource type="Texture2D" uid="uid://6sqn3dbvxaw8" path="res://world/assets/Table.png" id="18_6ywc2"]
+[ext_resource type="Texture2D" uid="uid://6sqn3dbvxaw8" path="res://world/assets/table.png" id="18_6ywc2"]
 [ext_resource type="Texture2D" uid="uid://dm7ngapdahjq3" path="res://items/assets/DrinkMixer.png" id="20_1f4a0"]
 [ext_resource type="Texture2D" uid="uid://cbs1ki48pom81" path="res://items/assets/PeppermintExtractor.png" id="22_pr880"]
 [ext_resource type="Resource" uid="uid://ds0tp7lw6qlmg" path="res://items/resources/chocolate.tres" id="23_1f4a0"]
@@ -30,6 +30,7 @@
 [ext_resource type="Texture2D" uid="uid://c6k5xiadfgw2b" path="res://items/assets/Creamer.png" id="27_1n0og"]
 [ext_resource type="Resource" uid="uid://vp5dn24jb38f" path="res://items/resources/creamer.tres" id="27_ubl6u"]
 [ext_resource type="Texture2D" uid="uid://d020q6xjfuwyw" path="res://items/assets/WhippedCream.png" id="29_t42af"]
+[ext_resource type="Resource" uid="uid://bi7up221jmmr1" path="res://items/resources/whipped_cream.tres" id="29_xdu4t"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ccdw7"]
 size = Vector2(575, 220)
@@ -288,6 +289,8 @@ texture = ExtResource("25_pr880")
 
 [node name="CreamerAdder" type="Area2D" parent="." unique_id=939951966]
 position = Vector2(215, 77)
+collision_layer = 8
+collision_mask = 0
 script = ExtResource("26_7dw75")
 drink_component = ExtResource("27_ubl6u")
 duration = 3.0
@@ -303,7 +306,10 @@ texture = ExtResource("27_1n0og")
 
 [node name="WhippedCreamAdder" type="Area2D" parent="." unique_id=469553357]
 position = Vector2(353, 76)
+collision_layer = 8
+collision_mask = 0
 script = ExtResource("26_7dw75")
+drink_component = ExtResource("29_xdu4t")
 duration = 2.0
 interactable_name = "Whipped Cream Adder"
 metadata/_custom_type_script = "uid://dgghn383biqcj"
@@ -319,3 +325,10 @@ texture = ExtResource("29_t42af")
 position = Vector2(458, 240)
 script = ExtResource("26_3f3uf")
 metadata/_custom_type_script = "uid://bdc8qakcc6xe7"
+
+[node name="Label" type="Label" parent="CustomerController" unique_id=382414678]
+offset_left = -3.0
+offset_top = -223.0
+offset_right = 98.0
+offset_bottom = -200.0
+text = "Approval: 0.0"

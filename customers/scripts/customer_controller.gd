@@ -33,7 +33,7 @@ func  _customer_served(new_approval: float) -> void:
 	if current_customer:
 		current_customer.queue_free()
 	approval += new_approval
-	print(approval)
+	$Label.text = "Approval: "  + str(approval)
 	spawn_customer()
 
 

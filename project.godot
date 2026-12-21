@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="Cozy Winter Jam"
+config/name="Barista of the North"
 run/main_scene="uid://d1h0y5mrpp2vi"
 config/features=PackedStringArray("4.8")
 config/icon="res://icon.svg"

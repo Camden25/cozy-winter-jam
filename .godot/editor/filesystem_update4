@@ -1,6 +1,5 @@
-res://customers/resources/Performative.tres
-res://customers/resources/performative.tres
 res://world/scenes/world.tscn
-res://customers/resources/sugar_rushy.tres
 res://customers/scripts/customer_controller.gd
-res://customers/resources/caramel_topped.tres
+res://items/scripts/drink_pickup.gd
+res://items/scripts/drink_component_adder.gd
+res://items/scripts/drink_mixer.gd

@@ -50,7 +50,10 @@ func spawn_item(item: Item) -> void:
 	get_tree().get_first_node_in_group("ItemHolder").add_child(item_pickup)
 
 func _timer_timeout() -> void:
-	var output_drink: Drink = input_drink.duplicate()
+	var output_drink: Drink = Drink.new()
+	output_drink.item_name = input_drink.item_name
+	output_drink.texture = input_drink.texture
+	output_drink.components = input_drink.components.duplicate()
 	output_drink.components.append(input_drink_component)
 	input_drink = null
 	input_drink_component = null
